@@ -1,0 +1,17 @@
+{
+  "name": "sync-party-template",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"pnpm dev:ext\" \"pnpm dev:server\"",
+    "dev:ext": "pnpm -C packages/extension dev",
+    "dev:server": "cd server && go run ./cmd/server",
+    "build": "pnpm -C packages/extension build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

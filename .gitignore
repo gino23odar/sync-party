@@ -1,0 +1,6 @@
+node_modules/
+packages/extension/dist/
+packages/shared/dist/
+server/bin/
+server/tmp/
+.DS_Store

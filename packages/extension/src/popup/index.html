@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sync Party</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Sync Party</h1>
+      <label>
+        Server URL
+        <input id="serverUrl" type="text" placeholder="http://localhost:8080" />
+      </label>
+      <label>
+        Room ID
+        <input id="roomId" type="text" placeholder="my-room" />
+      </label>
+      <label>
+        Username (optional)
+        <input id="username" type="text" placeholder="alex" />
+      </label>
+      <label>
+        Role
+        <select id="role">
+          <option value="HOST">Host</option>
+          <option value="FOLLOWER">Follower</option>
+        </select>
+      </label>
+      <div class="button-row">
+        <button id="connect">Connect</button>
+        <button id="disconnect">Disconnect</button>
+      </div>
+      <button id="syncTab">Sync this tab</button>
+      <div class="status">
+        <p><strong>Status:</strong> <span id="status">Disconnected</span></p>
+        <p><strong>Room:</strong> <span id="statusRoom">-</span></p>
+        <p><strong>Role:</strong> <span id="statusRole">-</span></p>
+        <p><strong>Video detected:</strong> <span id="statusVideo">-</span></p>
+      </div>
+    </div>
+    <script type="module" src="./index.ts"></script>
+  </body>
+</html>

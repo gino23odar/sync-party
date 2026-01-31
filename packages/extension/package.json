@@ -1,0 +1,18 @@
+{
+  "name": "@sync-party/extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "TARGET=chrome vite build --watch --mode development",
+    "build": "pnpm -C ../shared build && TARGET=chrome vite build --mode production && TARGET=firefox vite build --mode production"
+  },
+  "dependencies": {
+    "@sync-party/shared": "workspace:*",
+    "webextension-polyfill": "^0.12.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}
